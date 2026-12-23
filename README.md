@@ -1,4 +1,4 @@
-# Estudios de vivienda: Canadá (2233 estudios abiertos de Aptología)
+# Estudios de vivienda: Canadá (2234 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-canada-48c94/
 
@@ -90,6 +90,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Abbotsford (Canadá) vs Chartres (Francia): Abbotsford (Canadá) es 2,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-abbotsford-ca-vs-chartres-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-abbotsford-ca-vs-chartres-fr> |
 | [Venta en Abbotsford (Canadá) vs Chía (Colombia): Abbotsford (Canadá) es 2,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-abbotsford-ca-vs-chia-co.html) | <https://www.aptologia.com/estudios/comparar-venta-abbotsford-ca-vs-chia-co> |
 | [Venta en Abbotsford (Canadá) vs Coimbra (Portugal): Abbotsford (Canadá) es 1,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-abbotsford-ca-vs-coimbra-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-abbotsford-ca-vs-coimbra-pt> |
+| [Venta en Abbotsford (Canadá) vs Colina (Chile): Colina (Chile) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-abbotsford-ca-vs-colina-cl.html) | <https://www.aptologia.com/estudios/comparar-venta-abbotsford-ca-vs-colina-cl> |
 | [Venta en Abbotsford (Canadá) vs Condeixa-a-Nova (Portugal): Abbotsford (Canadá) es 1,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-abbotsford-ca-vs-condeixa-a-nova-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-abbotsford-ca-vs-condeixa-a-nova-pt> |
 | [Venta en Abbotsford (Canadá) vs Coquimbo (Chile): Abbotsford (Canadá) es 3,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-abbotsford-ca-vs-coquimbo-cl.html) | <https://www.aptologia.com/estudios/comparar-venta-abbotsford-ca-vs-coquimbo-cl> |
 | [Venta en Abbotsford (Canadá) vs Covilhã (Portugal): Abbotsford (Canadá) es 2,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-abbotsford-ca-vs-covilha-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-abbotsford-ca-vs-covilha-pt> |
