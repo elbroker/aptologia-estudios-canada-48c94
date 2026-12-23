@@ -1,4 +1,4 @@
-# Estudios de vivienda: Canadá (2232 estudios abiertos de Aptología)
+# Estudios de vivienda: Canadá (2233 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-canada-48c94/
 
@@ -1337,6 +1337,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Langley (Canadá) vs Punilla (Argentina): Langley (Canadá) es 6,8 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-langley-ca-vs-punilla-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-langley-ca-vs-punilla-ar> |
 | [Venta en Langley (Canadá) vs Quimper (Francia): Langley (Canadá) es 2,7 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-langley-ca-vs-quimper-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-langley-ca-vs-quimper-fr> |
 | [Venta en Langley (Canadá) vs Rancagua (Chile): Langley (Canadá) es 5,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-langley-ca-vs-rancagua-cl.html) | <https://www.aptologia.com/estudios/comparar-venta-langley-ca-vs-rancagua-cl> |
+| [Venta en Langley (Canadá) vs Rennes (Francia): Langley (Canadá) es 2,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-langley-ca-vs-rennes-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-langley-ca-vs-rennes-fr> |
 | [Venta en Langley (Canadá) vs Richmond (Canadá): Richmond (Canadá) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-langley-vs-richmond.html) | <https://www.aptologia.com/estudios/comparar-venta-langley-vs-richmond> |
 | [Venta en Langley (Canadá) vs Rouen (Francia): Langley (Canadá) es 3,8 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-langley-ca-vs-rouen-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-langley-ca-vs-rouen-fr> |
 | [Venta en Langley (Canadá) vs Royan (Francia): Langley (Canadá) es 2,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-langley-ca-vs-royan-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-langley-ca-vs-royan-fr> |
