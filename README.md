@@ -1,4 +1,4 @@
-# Estudios de vivienda: Canadá (2231 estudios abiertos de Aptología)
+# Estudios de vivienda: Canadá (2232 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-canada-48c94/
 
@@ -970,6 +970,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Duncan (Canadá) vs San Carlos de Bariloche (Argentina): Duncan (Canadá) es 3,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-duncan-ca-vs-san-carlos-de-bariloche-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-duncan-ca-vs-san-carlos-de-bariloche-ar> |
 | [Venta en Duncan (Canadá) vs San Javier (Argentina): Duncan (Canadá) es 5,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-duncan-ca-vs-san-javier-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-duncan-ca-vs-san-javier-ar> |
 | [Venta en Duncan (Canadá) vs San Lorenzo (Argentina): Duncan (Canadá) es 6,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-duncan-ca-vs-san-lorenzo-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-duncan-ca-vs-san-lorenzo-ar> |
+| [Venta en Duncan (Canadá) vs San Lorenzo (Paraguay): Duncan (Canadá) es 5,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-duncan-ca-vs-san-lorenzo-py.html) | <https://www.aptologia.com/estudios/comparar-venta-duncan-ca-vs-san-lorenzo-py> |
 | [Venta en Duncan (Canadá) vs San Miguel de Tucumán (Argentina): Duncan (Canadá) es 6,8 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-duncan-ca-vs-san-miguel-de-tucuman-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-duncan-ca-vs-san-miguel-de-tucuman-ar> |
 | [Venta en Duncan (Canadá) vs San Pedro Garza García (México): San Pedro Garza García (México) es 2,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-duncan-ca-vs-san-pedro-garza-garcia-mx.html) | <https://www.aptologia.com/estudios/comparar-venta-duncan-ca-vs-san-pedro-garza-garcia-mx> |
 | [Venta en Duncan (Canadá) vs San Rafael (Argentina): Duncan (Canadá) es 4,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-duncan-ca-vs-san-rafael-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-duncan-ca-vs-san-rafael-ar> |
