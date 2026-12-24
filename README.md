@@ -1,4 +1,4 @@
-# Estudios de vivienda: Canadá (2711 estudios abiertos de Aptología)
+# Estudios de vivienda: Canadá (2712 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-canada-48c94/
 
@@ -329,6 +329,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Burnaby (Canadá) vs Maple Ridge (Canadá): Maple Ridge (Canadá) es 1,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-burnaby-vs-maple-ridge.html) | <https://www.aptologia.com/estudios/comparar-venta-burnaby-vs-maple-ridge> |
 | [Venta en Burnaby (Canadá) vs Mar del Tuyú (Argentina): Burnaby (Canadá) es 14,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-burnaby-ca-vs-mar-del-tuyu-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-burnaby-ca-vs-mar-del-tuyu-ar> |
 | [Venta en Burnaby (Canadá) vs Marinha Grande (Portugal): Burnaby (Canadá) es 2,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-burnaby-ca-vs-marinha-grande-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-burnaby-ca-vs-marinha-grande-pt> |
+| [Venta en Burnaby (Canadá) vs Matosinhos (Portugal): Burnaby (Canadá) es 1,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-burnaby-ca-vs-matosinhos-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-burnaby-ca-vs-matosinhos-pt> |
 | [Venta en Burnaby (Canadá) vs Melilla (España): Burnaby (Canadá) es 2,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-burnaby-ca-vs-melilla-es.html) | <https://www.aptologia.com/estudios/comparar-venta-burnaby-ca-vs-melilla-es> |
 | [Venta en Burnaby (Canadá) vs Merlo (Argentina): Burnaby (Canadá) es 7,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-burnaby-ca-vs-merlo-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-burnaby-ca-vs-merlo-ar> |
 | [Venta en Burnaby (Canadá) vs Monte Hermoso (Argentina): Burnaby (Canadá) es 4,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-burnaby-ca-vs-monte-hermoso-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-burnaby-ca-vs-monte-hermoso-ar> |
