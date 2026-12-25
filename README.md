@@ -1,4 +1,4 @@
-# Estudios de vivienda: Canadá (3460 estudios abiertos de Aptología)
+# Estudios de vivienda: Canadá (3461 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-canada-48c94/
 
@@ -1774,6 +1774,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Kelowna (Canadá) vs Metz (Francia): Kelowna (Canadá) es 2,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-kelowna-ca-vs-metz-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-kelowna-ca-vs-metz-fr> |
 | [Venta en Kelowna (Canadá) vs Montauban (Francia): Kelowna (Canadá) es 2,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-kelowna-ca-vs-montauban-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-kelowna-ca-vs-montauban-fr> |
 | [Venta en Kelowna (Canadá) vs Monte Hermoso (Argentina): Kelowna (Canadá) es 3,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-kelowna-ca-vs-monte-hermoso-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-kelowna-ca-vs-monte-hermoso-ar> |
+| [Venta en Kelowna (Canadá) vs Montevideo (Uruguay): Kelowna (Canadá) es 3,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-kelowna-ca-vs-montevideo-uy.html) | <https://www.aptologia.com/estudios/comparar-venta-kelowna-ca-vs-montevideo-uy> |
 | [Venta en Kelowna (Canadá) vs Montijo (Portugal): Kelowna (Canadá) es 1,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-kelowna-ca-vs-montijo-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-kelowna-ca-vs-montijo-pt> |
 | [Venta en Kelowna (Canadá) vs Moreno (Argentina): Kelowna (Canadá) es 3,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-kelowna-ca-vs-moreno-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-kelowna-ca-vs-moreno-ar> |
 | [Venta en Kelowna (Canadá) vs Málaga (España): Kelowna (Canadá) es 1,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-kelowna-ca-vs-malaga-es.html) | <https://www.aptologia.com/estudios/comparar-venta-kelowna-ca-vs-malaga-es> |
