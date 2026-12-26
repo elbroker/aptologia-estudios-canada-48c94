@@ -1,4 +1,4 @@
-# Estudios de vivienda: Canadá (3736 estudios abiertos de Aptología)
+# Estudios de vivienda: Canadá (3737 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-canada-48c94/
 
@@ -1590,6 +1590,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Duncan (Canadá) vs Puchuncaví (Chile): Duncan (Canadá) es 1,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-duncan-ca-vs-puchuncavi-cl.html) | <https://www.aptologia.com/estudios/comparar-venta-duncan-ca-vs-puchuncavi-cl> |
 | [Venta en Duncan (Canadá) vs Pucón (Chile): Duncan (Canadá) es 2,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-duncan-ca-vs-pucon-cl.html) | <https://www.aptologia.com/estudios/comparar-venta-duncan-ca-vs-pucon-cl> |
 | [Venta en Duncan (Canadá) vs Puerto Montt (Chile): Duncan (Canadá) es 3,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-duncan-ca-vs-puerto-montt-cl.html) | <https://www.aptologia.com/estudios/comparar-venta-duncan-ca-vs-puerto-montt-cl> |
+| [Venta en Duncan (Canadá) vs Punilla (Argentina): Duncan (Canadá) es 6,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-duncan-ca-vs-punilla-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-duncan-ca-vs-punilla-ar> |
 | [Venta en Duncan (Canadá) vs Punta Cana (República Dominicana): Duncan (Canadá) es 2,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-duncan-ca-vs-punta-cana-do.html) | <https://www.aptologia.com/estudios/comparar-venta-duncan-ca-vs-punta-cana-do> |
 | [Venta en Duncan (Canadá) vs Punta del Este (Uruguay): Duncan (Canadá) es 1,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-duncan-ca-vs-punta-del-este-uy.html) | <https://www.aptologia.com/estudios/comparar-venta-duncan-ca-vs-punta-del-este-uy> |
 | [Venta en Duncan (Canadá) vs Póvoa de Lanhoso (Portugal): Duncan (Canadá) es 1,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-duncan-ca-vs-povoa-de-lanhoso-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-duncan-ca-vs-povoa-de-lanhoso-pt> |
