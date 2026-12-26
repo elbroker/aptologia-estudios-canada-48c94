@@ -1,4 +1,4 @@
-# Estudios de vivienda: Canadá (4024 estudios abiertos de Aptología)
+# Estudios de vivienda: Canadá (4025 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-canada-48c94/
 
@@ -1886,6 +1886,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Kamloops (Canadá) vs Montevideo (Uruguay): Kamloops (Canadá) es 2,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-kamloops-ca-vs-montevideo-uy.html) | <https://www.aptologia.com/estudios/comparar-venta-kamloops-ca-vs-montevideo-uy> |
 | [Venta en Kamloops (Canadá) vs Montijo (Portugal): Montijo (Portugal) es 1,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-kamloops-ca-vs-montijo-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-kamloops-ca-vs-montijo-pt> |
 | [Venta en Kamloops (Canadá) vs Moreno (Argentina): Kamloops (Canadá) es 2,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-kamloops-ca-vs-moreno-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-kamloops-ca-vs-moreno-ar> |
+| [Venta en Kamloops (Canadá) vs Morón (Argentina): Kamloops (Canadá) es 4,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-kamloops-ca-vs-moron-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-kamloops-ca-vs-moron-ar> |
 | [Venta en Kamloops (Canadá) vs Murcia (España): Kamloops (Canadá) es 1,7 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-kamloops-ca-vs-murcia-es.html) | <https://www.aptologia.com/estudios/comparar-venta-kamloops-ca-vs-murcia-es> |
 | [Venta en Kamloops (Canadá) vs Málaga (España): Kamloops (Canadá) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-kamloops-ca-vs-malaga-es.html) | <https://www.aptologia.com/estudios/comparar-venta-kamloops-ca-vs-malaga-es> |
 | [Venta en Kamloops (Canadá) vs Nanaimo (Canadá): Nanaimo (Canadá) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-kamloops-vs-nanaimo.html) | <https://www.aptologia.com/estudios/comparar-venta-kamloops-vs-nanaimo> |
