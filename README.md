@@ -1,4 +1,4 @@
-# Estudios de vivienda: Canadá (4364 estudios abiertos de Aptología)
+# Estudios de vivienda: Canadá (4365 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-canada-48c94/
 
@@ -1587,6 +1587,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Delta (Canadá) vs Palhoça (Brasil): Delta (Canadá) es 6,7 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-delta-ca-vs-palhoca-br.html) | <https://www.aptologia.com/estudios/comparar-venta-delta-ca-vs-palhoca-br> |
 | [Venta en Delta (Canadá) vs Palma de Mallorca (España): Delta (Canadá) es 1,7 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-delta-ca-vs-palma-de-mallorca-es.html) | <https://www.aptologia.com/estudios/comparar-venta-delta-ca-vs-palma-de-mallorca-es> |
 | [Venta en Delta (Canadá) vs Paraná (Argentina): Delta (Canadá) es 12,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-delta-ca-vs-parana-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-delta-ca-vs-parana-ar> |
+| [Venta en Delta (Canadá) vs Paris (Francia): Delta (Canadá) es 1,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-delta-ca-vs-paris-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-delta-ca-vs-paris-fr> |
 | [Venta en Delta (Canadá) vs Passo Fundo (Brasil): Delta (Canadá) es 9,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-delta-ca-vs-passo-fundo-br.html) | <https://www.aptologia.com/estudios/comparar-venta-delta-ca-vs-passo-fundo-br> |
 | [Venta en Delta (Canadá) vs Pau (Francia): Delta (Canadá) es 4,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-delta-ca-vs-pau-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-delta-ca-vs-pau-fr> |
 | [Venta en Delta (Canadá) vs Paulínia (Brasil): Delta (Canadá) es 6,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-delta-ca-vs-paulinia-br.html) | <https://www.aptologia.com/estudios/comparar-venta-delta-ca-vs-paulinia-br> |
