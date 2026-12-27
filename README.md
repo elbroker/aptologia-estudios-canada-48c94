@@ -1,4 +1,4 @@
-# Estudios de vivienda: Canadá (4132 estudios abiertos de Aptología)
+# Estudios de vivienda: Canadá (4133 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-canada-48c94/
 
@@ -2374,6 +2374,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Langford (Canadá) vs San Rafael (Argentina): Langford (Canadá) es 3,7 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-langford-ca-vs-san-rafael-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-langford-ca-vs-san-rafael-ar> |
 | [Venta en Langford (Canadá) vs San Vicente (Argentina): Langford (Canadá) es 2,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-langford-ca-vs-san-vicente-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-langford-ca-vs-san-vicente-ar> |
 | [Venta en Langford (Canadá) vs Santa Cruz de la Sierra (Bolivia): Langford (Canadá) es 4,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-langford-ca-vs-santa-cruz-de-la-sierra-bo.html) | <https://www.aptologia.com/estudios/comparar-venta-langford-ca-vs-santa-cruz-de-la-sierra-bo> |
+| [Venta en Langford (Canadá) vs Santa Fe (Argentina): Langford (Canadá) es 6,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-langford-ca-vs-santa-fe-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-langford-ca-vs-santa-fe-ar> |
 | [Venta en Langford (Canadá) vs Santa Maria da Feira (Portugal): Langford (Canadá) es 1,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-langford-ca-vs-santa-maria-da-feira-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-langford-ca-vs-santa-maria-da-feira-pt> |
 | [Venta en Langford (Canadá) vs Santa Rosa (Brasil): Langford (Canadá) es 8,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-langford-ca-vs-santa-rosa-br.html) | <https://www.aptologia.com/estudios/comparar-venta-langford-ca-vs-santa-rosa-br> |
 | [Venta en Langford (Canadá) vs Santarém (Portugal): Langford (Canadá) es 1,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-langford-ca-vs-santarem-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-langford-ca-vs-santarem-pt> |
