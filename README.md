@@ -1,4 +1,4 @@
-# Estudios de vivienda: Canadá (4363 estudios abiertos de Aptología)
+# Estudios de vivienda: Canadá (4364 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-canada-48c94/
 
@@ -1262,6 +1262,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Coquitlam (Canadá) vs Lagoa (Algarve) (Portugal): Lagoa (Algarve) (Portugal) es 1,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-coquitlam-ca-vs-lagoa-algarve-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-coquitlam-ca-vs-lagoa-algarve-pt> |
 | [Venta en Coquitlam (Canadá) vs Lagoa Santa (Brasil): Coquitlam (Canadá) es 4,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-coquitlam-ca-vs-lagoa-santa-br.html) | <https://www.aptologia.com/estudios/comparar-venta-coquitlam-ca-vs-lagoa-santa-br> |
 | [Venta en Coquitlam (Canadá) vs Lagos (Portugal): Lagos (Portugal) es 1,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-coquitlam-ca-vs-lagos-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-coquitlam-ca-vs-lagos-pt> |
+| [Venta en Coquitlam (Canadá) vs Lambaré (Paraguay): Coquitlam (Canadá) es 4,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-coquitlam-ca-vs-lambare-py.html) | <https://www.aptologia.com/estudios/comparar-venta-coquitlam-ca-vs-lambare-py> |
 | [Venta en Coquitlam (Canadá) vs Langford (Canadá): Coquitlam (Canadá) es 1,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-coquitlam-vs-langford.html) | <https://www.aptologia.com/estudios/comparar-venta-coquitlam-vs-langford> |
 | [Venta en Coquitlam (Canadá) vs Langley (Canadá): Coquitlam (Canadá) es 1,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-coquitlam-vs-langley.html) | <https://www.aptologia.com/estudios/comparar-venta-coquitlam-vs-langley> |
 | [Venta en Coquitlam (Canadá) vs Lanús (Argentina): Coquitlam (Canadá) es 7,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-canada-48c94/comparar-venta-coquitlam-ca-vs-lanus-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-coquitlam-ca-vs-lanus-ar> |
